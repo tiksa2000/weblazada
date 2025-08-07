@@ -1,0 +1,110 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f5f5;
+  color: #333;
+  padding: 1rem;
+}
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+header h1 {
+  font-size: 2rem;
+  color: #111;
+}
+.product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.product-card {
+  position: relative;
+  display: flex;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  padding: 1rem;
+  align-items: center;
+  gap: 1rem;
+}
+.product-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+.rank {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #0070f3;
+  color: #fff;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+.info h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.3rem;
+}
+.info p {
+  margin-bottom: 0.4rem;
+  color: #555;
+}
+.buttons {
+  margin-top: 0.3rem;
+}
+.btn {
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  color: #fff;
+  text-decoration: none;
+  margin-right: 0.5rem;
+  transition: 0.2s;
+  display: inline-block;
+}
+.btn:hover {
+  opacity: 0.85;
+}
+.shopee {
+  background: #ee4d2d;
+}
+.vcagundam {
+  background-color: #2a9d8f;
+}
+.sales-rating {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #444;
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.sales-rating strong {
+  color: #222;
+  margin-right: 4px;
+}
+.stars {
+  color: #f5c518; /* สีเหลืองดาว */
+  font-size: 1rem;
+}
+.top-platform {
+  font-weight: 600;
+}
+.platform.shopee {
+  color: #ee4d2d;
+}
+.platform.vcagundam {
+  color: #2a9d8f;
+}
+footer {
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 0.85rem;
+  color: #888;
+}

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>เปรียบเทียบราคากันพลา Top 10</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      padding: 1rem;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    header h1 {
+      font-size: 2rem;
+      color: #111;
+    }
+    .product-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .product-card {
+      position: relative;
+      display: flex;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      padding: 1rem;
+      align-items: center;
+      gap: 1rem;
+    }
+    .product-card img {
+      width: 120px;
+      height: 120px;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+    .rank {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: #0070f3;
+      color: #fff;
+      padding: 3px 8px;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      font-weight: bold;
+    }
+    .info h2 {
+      font-size: 1.2rem;
+      margin-bottom: 0.3rem;
+    }
+    .info p {
+      margin-bottom: 0.4rem;
+      color: #555;
+    }
+    .buttons {
+      margin-top: 0.3rem;
+    }
+    .btn {
+      padding: 5px 12px;
+      border-radius: 5px;
+      font-size: 0.9rem;
+      color: #fff;
+      text-decoration: none;
+      margin-right: 0.5rem;
+      transition: 0.2s;
+      display: inline-block;
+    }
+    .btn:hover {
+      opacity: 0.85;
+    }
+    .shopee {
+      background: #ee4d2d;
+    }
+    .vcagundam {
+      background-color: #2a9d8f;
+    }
+    .sales-rating {
+      margin-top: 8px;
+      font-size: 0.9rem;
+      color: #444;
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .sales-rating strong {
+      color: #222;
+      margin-right: 4px;
+    }
+    .stars {
+      color: #f5c518; /* สีเหลืองดาว */
+      font-size: 1rem;
+    }
+    .top-platform {
+      font-weight: 600;
+    }
+    .platform.shopee {
+      color: #ee4d2d;
+    }
+    .platform.vcagundam {
+      color: #2a9d8f;
+    }
+    footer {
+      text-align: center;
+      margin-top: 3rem;
+      font-size: 0.85rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>เปรียบเทียบราคากันพลา Top 10</h1>
+    <p>กดดูราคาจาก Shopee, VCA Gundam และ Bandai Official</p>
+  </header>
+
+  <section class="product-list">
+
+    <!-- สินค้าอันดับ 1 -->
+    <div class="product-card">
+      <span class="rank">1</span>
+      <img src="https://da.lnwfile.com/_/da/_raw/ew/z6/g8.jpg" alt="MG Phenex Ver.Ka" />
+      <div class="info">
+        <h2>MG 1/100 Phenex Ver.Ka</h2>
+        <p>รุ่นเคลือบทองพิเศษ Extra Finish สุดหรู</p>
+        <div class="buttons">
+          <a class="btn shopee" href="https://shopee.co.th/search?keyword=phenex+ver.ka" target="_blank">Shopee</a>
+          <a class="btn vcagundam" href="https://vcagundam.com/search?q=phenex+ver.ka" target="_blank">VCA Gundam</a>
+        </div>
+        <div class="sales-rating">
+          <div class="sales"><strong>ยอดขาย:</strong> 1,200 ชิ้น</div>
+          <div class="rating"><strong>คะแนนรีวิว:</strong> <span class="stars">★★★★☆</span></div>
+          <div class="top-platform"><strong>คนซื้อมากกว่า:</strong> <span class="platform shopee">Shopee</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- สินค้าอันดับ 2 -->
+    <div class="product-card">
+      <span class="rank">2</span>
+      <img src="https://da.lnwfile.com/_/da/_raw/ej/65/bx.jpg" alt="MG RX-78-2 Revive" />
+      <div class="info">
+        <h2>MG 1/100 RX-78-2 Revive</h2>
+        <p>เกรด Master Grade รุ่นคลาสสิค</p>
+        <div class="buttons">
+          <a class="btn shopee" href="https://shopee.co.th/search?keyword=mg%201%2F100%20rx-78-2%20revive" target="_blank">Shopee</a>
+          <a class="btn vcagundam" href="https://www.vcagundam.com/product/67/mg-rx-78-2-gundam-ver-3-0" target="_blank">VCA Gundam</a>
+        </div>
+        <div class="sales-rating">
+          <div class="sales"><strong>ยอดขาย:</strong> 850 ชิ้น</div>
+          <div class="rating"><strong>คะแนนรีวิว:</strong> <span class="stars">★★★★☆</span></div>
+          <div class="top-platform"><strong>คนซื้อมากกว่า:</strong> <span class="platform vcagundam">VCA Gundam</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- สินค้าอันดับ 3 -->
+    <div class="product-card">
+      <span class="rank">3</span>
+      <img src="https://da.lnwfile.com/_/da/_raw/3e/m9/z7.jpg" alt="HG Gundam Aerial" />
+      <div class="info">
+        <h2>HG Gundam Aerial</h2>
+        <p>เกรด High Grade รุ่นใหม่ล่าสุด</p>
+        <div class="buttons">
+          <a class="btn shopee" href="https://shopee.co.th/search?keyword=hg%20gundam%20aerial" target="_blank">Shopee</a>
+          <a class="btn vcagundam" href="https://www.vcagundam.com/product/3108/hg-gundam-aerial" target="_blank">VCA Gundam</a>
+        </div>
+        <div class="sales-rating">
+          <div class="sales"><strong>ยอดขาย:</strong> 1,000 ชิ้น</div>
+          <div class="rating"><strong>คะแนนรีวิว:</strong> <span class="stars">★★★☆☆</span></div>
+          <div class="top-platform"><strong>คนซื้อมากกว่า:</strong> <span class="platform shopee">Shopee</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- สินค้าอันดับ 4 -->
+    <div class="product-card">
+      <span class="rank">4</span>
+      <img src="https://da.lnwfile.com/_/da/_raw/41/am/gq.jpg" alt="RG Sazabi" />
+      <div class="info">
+        <h2>RG Sazabi</h2>
+        <p>เกรด Real Grade รุ่นยอดนิยม</p>
+        <div class="buttons">
+          <a class="btn shopee" href="https://shopee.co.th/search?keyword=rg%20sazabi" target="_blank">Shopee</a>
+          <a class="btn vcagundam" href="https://www.vcagundam.com/product/1874/rg-msn-04-sazabi" target="_blank">VCA Gundam</a>
+        </div>
+        <div class="sales-rating">
+          <div class="sales"><strong>ยอดขาย:</strong> 920 ชิ้น</div>
+          <div class="rating"><strong>คะแนนรีวิว:</strong> <span class="stars">★★★★☆</span></div>
+          <div class="top-platform"><strong>คนซื้อมากกว่า:</strong> <span class="platform shopee">Shopee</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- สินค้าอันดับ 5 -->
+    <div class="product-card">
+      <span class="rank">5</span>
+      <img src="https://da.lnwfile.com/_/da/_raw/e2/de/3h.jpg" alt="HG Zaku II" />
+      <div class="info">
+        <h2>HG Zaku II (HGUC)</h2>
+        <p>เกรด High Grade โมบิลสูทยอดนิยม</p>
+        <div class="buttons">
+          <a class="btn shopee" href="https://shopee.co.th/search?keyword=hg%20zaku%20ii%20(hguc)" target="_blank">Shopee</a>
+          <a class="btn vcagundam" href="https://www.vcagundam.com/product/2956/hg-ms-06-zaku-ii-2021" target="_blank">VCA Gundam</a>
+        </div>
+        <div class="sales-rating">
+          <div class="sales"><strong>ยอดขาย:</strong> 1,150 ชิ้น</div>
+          <div class="rating"><strong>คะแนนรีวิว:</strong> <span class="stars">★★★☆☆</span></div>
+          <div class="top-platform"><strong>คนซื้อมากกว่า:</strong> <span class="platform vcagundam">VCA Gundam</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- สินค้าอันดับ 6 -->
+    <div class="product-card">
+      <span class="rank">6</span>
+      <img src="https://da.lnwfile.com/_/da/_raw/9c/g3/vy.jpg" alt="MG Freedom Gundam Ver.2.0" />
+      <div class="info">
+        <h2>MG Freedom Gundam Ver. 2.0</h2>
+        <p>เกรด Master Grade รุ่นยอดนิยม</p>
+        <div class="buttons">
+          <a class="btn shopee" href="https://shopee.co.th/search?keyword=mg%20freedom%20gundam%20ver.%202.0" target="_blank">Shopee</a>
+          <a class="btn vcagundam" href="https://www.vcagundam.com/product/313/mg-freedom-gundam-ver-2-0" target="_blank">VCA Gundam</a>
+        </div>
+        <div class="sales-rating">
+          <div class="sales"><strong>ยอดขาย:</strong> 1,300 ชิ้น</div>
+          <div class="rating"><strong>คะแนนรีวิว:</strong> <span class="stars">★★★★★</span></div>
+          <div class="top-platform"><strong>คนซื้อมากกว่า:</strong> <span class="platform shopee">Shopee</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- สินค้าอันดับ 7 -->
+    <div class="product-card">
+      <span class="rank">7</span>
+      <img src="https://da.lnwfile.com/_/da/_raw/d3/pj/mu.jpg" alt="SD Gundam EX-Standard RX-78-2" />
+      <div class="info">
+        <h2>SD Gundam EX-Standard RX-78-2</h2>
+        <p>เกรด SD รุ่นน่ารัก ขนาดเล็ก</p>
+        <div class="buttons">
+          <a class="btn shopee" href="https://shopee.co.th/search?keyword=sdex%20rx-78-2%20gundam" target="_blank">Shopee</a>
+          <a class="btn vcagundam" href="https://www.vcagundam.com/product/2298/sdex-rx-78-2-gundam" target="_blank">VCA Gundam</a>
+        </div>
+        <div class="sales-rating">
+          <div class="sales"><strong>ยอดขาย:</strong> 680 ชิ้น</div>
+          <div class="rating"><strong>คะแนนรีวิว:</strong> <span class="stars">★★★☆☆</span></div>
+          <div class="top-platform"><strong>คนซื้อมากกว่า:</strong> <span class="platform vcagundam">VCA Gundam</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- สินค้าอันดับ 8 -->
+    <div class="product-card">
+      <span class="rank">8</span>
+      <img src="https://da.lnwfile.com/_/da/_raw/lq/ld/pf.jpg" alt="HG Gundam Exia" />
+      <div class="info">
+        <h2>HG Gundam Exia</h2>
+        <p>เกรด High Grade จากซีรีส์ 00</p>
+        <div class="buttons">
+          <a class="btn shopee" href="https://shopee.co.th/search?keyword=hg%20gundam%20exia" target="_blank">Shopee</a>
+          <a class="btn vcagundam" href="https://www.vcagundam.com/product/235/hg-gundam-exia" target="_blank">VCA Gundam</a>
+        </div>
+        <div class="sales-rating">
+          <div class="sales"><strong>ยอดขาย:</strong> 970 ชิ้น</div>
+          <div class="rating"><strong>คะแนนรีวิว:</strong> <span class="stars">★★★★☆</span></div>
+          <div class="top-platform"><strong>คนซื้อมากกว่า:</strong> <span class="platform shopee">Shopee</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- สินค้าอันดับ 9 -->
+    <div class="product-card">
+      <span class="rank">9</span>
+      <img src="https://da.lnwfile.com/_/da/_raw/eo/sz/s1.jpg" alt="HG Bael" />
+      <div class="info">
+        <h2>HG Bael</h2>
+        <p>เกรด High Grade จาก Gundam Iron-Blooded Orphans</p>
+        <div class="buttons">
+          <a class="btn shopee" href="https://shopee.co.th/search?keyword=hg%20bael" target="_blank">Shopee</a>
+          <a class="btn vcagundam" href="https://www.vcagundam.com/product/2139/hg-gundam-bael-2" target="_blank">VCA Gundam</a>
+        </div>
+        <div class="sales-rating">
+          <div class="sales"><strong>ยอดขาย:</strong> 620 ชิ้น</div>
+          <div class="rating"><strong>คะแนนรีวิว:</strong> <span class="stars">★★★☆☆</span></div>
+          <div class="top-platform"><strong>คนซื้อมากกว่า:</strong> <span class="platform vcagundam">VCA Gundam</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- สินค้าอันดับ 10 -->
+    <div class="product-card">
+      <span class="rank">10</span>
+      <img src="https://da.lnwfile.com/_/da/_raw/jm/d7/t6.jpg" alt="MG Nu Gundam Ver. Ka" />
+      <div class="info">
+        <h2>MG Nu Gundam Ver. Ka</h2>
+        <p>เกรด Master Grade รุ่นออกแบบโดย Katoki Hajime</p>
+        <div class="buttons">
+          <a class="btn shopee" href="https://shopee.co.th/search?keyword=mg%20rx-93%20nu%20gundam%20ver%20ka" target="_blank">Shopee</a>
+          <a class="btn vcagundam" href="https://www.vcagundam.com/product/2063/mg-rx-93-nu-gundam-ver-ka" target="_blank">VCA Gundam</a>
+        </div>
+        <div class="sales-rating">
+          <div class="sales"><strong>ยอดขาย:</strong> 1,100 ชิ้น</div>
+          <div class="rating"><strong>คะแนนรีวิว:</strong> <span class="stars">★★★★☆</span></div>
+          <div class="top-platform"><strong>คนซื้อมากกว่า:</strong> <span class="platform shopee">Shopee</span></div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2025 เว็บเปรียบเทียบราคากันพลาโดยคุณ
+  </footer>
+</body>
+</html>
